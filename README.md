@@ -13,11 +13,4 @@
 | СРС 8 | [srs8_post_explorer](srs8_post_explorer) | Post Explorer: Retrofit, пагинация, кэш, фильтры, создание постов и 14 тестов |
 | СРС 9 | [srs9_post_explorer](srs9_post_explorer) | Собственная и адаптивная иконки, unit/widget-тесты, 34 успешные проверки и Android-запуск |
 | СРС 10 | [srs10_taskflow](srs10_taskflow) | TaskFlow: SQLite/Drift, проекты и задачи, история, корзина, Undo, миграция, 38 тестов и нагрузочная база на 10 000 задач |
-
-
-```
-
-
-
-
-
+| СРС 11 | [srs11_taskflow](srs11_taskflow) | TaskFlow: Clean Architecture, Cubit, GetIt, обработка ошибок, сетевые шаблоны, избранное и 60 тестов |
