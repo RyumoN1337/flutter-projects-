@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Dart Study — Firebase", "request": "launch", "type": "dart", "program": "lib/main.dart", "toolArgs": ["--dart-define-from-file=config/firebase.json"]},
+    {"name": "Dart Study — гостевой режим", "request": "launch", "type": "dart", "program": "lib/main.dart"}
+  ]
+}

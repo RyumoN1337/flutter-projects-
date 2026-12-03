@@ -14,3 +14,4 @@
 | СРС 9 | [srs9_post_explorer](srs9_post_explorer) | Собственная и адаптивная иконки, unit/widget-тесты, 34 успешные проверки и Android-запуск |
 | СРС 10 | [srs10_taskflow](srs10_taskflow) | TaskFlow: SQLite/Drift, проекты и задачи, история, корзина, Undo, миграция, 38 тестов и нагрузочная база на 10 000 задач |
 | СРС 11 | [srs11_taskflow](srs11_taskflow) | TaskFlow: Clean Architecture, Cubit, GetIt, обработка ошибок, сетевые шаблоны, избранное и 60 тестов |
+| Основы Dart 1.1–1.9 | [dart_study](dart_study) | Учебный планировщик, 9 интерактивных тем Dart, регистрация и Firebase Authentication |
